@@ -1,0 +1,46 @@
+[
+  {
+    "mode": "bf16_bs1",
+    "batch_size": 1,
+    "load_sec": 9.19,
+    "static_vram_gb": 15.45,
+    "peak_vram_gb": 15.94,
+    "total_samples": 400,
+    "elapsed_sec": 609.82,
+    "sec_per_sample": 1.525,
+    "throughput_fps": 0.656
+  },
+  {
+    "mode": "bf16_bs4",
+    "batch_size": 4,
+    "load_sec": 7.82,
+    "static_vram_gb": 15.45,
+    "peak_vram_gb": 17.38,
+    "total_samples": 400,
+    "elapsed_sec": 490.79,
+    "sec_per_sample": 1.227,
+    "throughput_fps": 0.815
+  },
+  {
+    "mode": "int8_bs1",
+    "batch_size": 1,
+    "load_sec": 47.47,
+    "static_vram_gb": 10.8,
+    "peak_vram_gb": 12.43,
+    "total_samples": 400,
+    "elapsed_sec": 1933.18,
+    "sec_per_sample": 4.833,
+    "throughput_fps": 0.207
+  },
+  {
+    "mode": "int4_nf4_bs1",
+    "batch_size": 1,
+    "load_sec": 15.42,
+    "static_vram_gb": 7.54,
+    "peak_vram_gb": 9.17,
+    "total_samples": 400,
+    "elapsed_sec": 1001.87,
+    "sec_per_sample": 2.505,
+    "throughput_fps": 0.399
+  }
+]

@@ -1,0 +1,145 @@
+========================================
+EVALUATING: /root/autodl-tmp/SpatialSKy/results_qwen25vl_7b
+========================================
+
+>>> [bbox_Qwen2.5-VL-7B-Instruct.json]
+
+文件: bbox_Qwen2.5-VL-7B-Instruct.json
+精度: 0.0192 (7/365)
+
+>>> [color_Qwen2.5-VL-7B-Instruct.json]
+
+=== 文件精度统计 ===
+color_Qwen2.5-VL-7B-Instruct.json                   准确率: 3.00%  (3/100)
+
+总体精度: 3.00%  (3/100)
+
+>>> [counting_Qwen2.5-VL-7B-Instruct.json]
+
+=== 文件精度统计 ===
+counting_Qwen2.5-VL-7B-Instruct.json                准确率: 14.00%  (14/100)
+
+总体精度: 14.00%  (14/100)
+
+>>> [distance_Qwen2.5-VL-7B-Instruct.json]
+
+=== 文件精度统计 ===
+distance_Qwen2.5-VL-7B-Instruct.json                准确率: 31.00%  (31/100)
+
+总体精度: 31.00%  (31/100)
+
+>>> [freespace_Qwen2.5-VL-7B-Instruct.json]
+初始化Freespace评估器
+
+开始评估Freespace任务: /root/autodl-tmp/SpatialSKy/results_qwen25vl_7b/freespace_Qwen2.5-VL-7B-Instruct.json
+区域方法: convex_hull, 扩展: 10像素
+======================================================================
+总样本数: 100
+----------------------------------------------------------------------
+  进度: 100/100 (100.0%)
+
+评估完成!
+  成功: 100
+  失败: 0
+
+======================================================================
+总体评估结果
+======================================================================
+总预测点数: 4
+正确点数: 0
+总体准确率: 0.00%
+样本平均准确率: 0.00%
+样本中位准确率: 0.00%
+
+准确率分布:
+  100%: 0 (0.0%)
+  80-100%: 0 (0.0%)
+  50-80%: 0 (0.0%)
+  0-50%: 0 (0.0%)
+  0%: 100 (100.0%)
+======================================================================
+
+✅ 评估完成
+   总体准确率: 0.00%
+   样本平均准确率: 0.00%
+
+>>> [function_Qwen2.5-VL-7B-Instruct.json]
+Label根目录: /e2e-data/evad-tech-vla/lingfeng/UAVScenes/interval5_CAM_label
+加载了 26 个类别
+
+==============================
+开始评估文件: /root/autodl-tmp/SpatialSKy/results_qwen25vl_7b/function_Qwen2.5-VL-7B-Instruct.json
+==============================
+✅ 文件评估完成: function_Qwen2.5-VL-7B-Instruct.json
+Point任务: 0.00% | 选择题: 44.44% | 开放问答BLEU: 0.83% | 平均得分: 22.64%
+
+>>> [height_Qwen2.5-VL-7B-Instruct.json]
+
+=== 文件精度统计 ===
+height_Qwen2.5-VL-7B-Instruct.json                  准确率: 37.00%  (37/100)
+
+总体精度: 37.00%  (37/100)
+
+>>> [landing_Qwen2.5-VL-7B-Instruct.json]
+[Note] landing.py requires API Key (skipping unless API_KEY configured)
+
+>>> [multi_image_caption_Qwen2.5-VL-7B-Instruct.json]
+
+========= 评估结果 =========
+[multi_image_caption_Qwen2.5-VL-7B-Instruct.json] BLEU-1: 0.2918, BLEU-2: 0.1361, BLEU-3: 0.0632, BLEU-4: 0.0326
+
+========= 平均 BLEU =========
+[multi_image_caption_Qwen2.5-VL-7B-Instruct.json] Avg BLEU: 0.1309
+
+>>> [pointing_Qwen2.5-VL-7B-Instruct.json]
+Label根目录: /root/autodl-tmp/SpatialSKy/UAVScenes/interval5_CAM_label
+加载了 26 个类别
+
+开始评估: /root/autodl-tmp/SpatialSKy/results_qwen25vl_7b/pointing_Qwen2.5-VL-7B-Instruct.json
+======================================================================
+总样本数: 100
+----------------------------------------------------------------------
+  进度: 100/100 (100.0%)
+
+评估完成!
+  成功: 100
+  失败: 0
+
+======================================================================
+总体评估结果
+======================================================================
+总预测点数: 0
+正确点数: 0
+总体准确率: 0.00%
+样本平均准确率: 0.00%
+
+各类别准确率:
+----------------------------------------------------------------------
+  unknown                  :   0.00% (样本数: 100)
+======================================================================
+
+✅ 评估完成
+   总体准确率: 0.00%
+   样本平均准确率: 0.00%
+
+>>> [reverse_Qwen2.5-VL-7B-Instruct.json]
+
+=== 文件精度统计 ===
+reverse_Qwen2.5-VL-7B-Instruct.json                 准确率: 19.00%  (19/100)
+
+总体精度: 19.00%  (19/100)
+
+>>> [single_image_caption_Qwen2.5-VL-7B-Instruct.json]
+
+========= 评估结果 =========
+[single_image_caption_Qwen2.5-VL-7B-Instruct.json] BLEU-1: 0.3308, BLEU-2: 0.1555, BLEU-3: 0.0777, BLEU-4: 0.0435
+
+========= 平均 BLEU =========
+[single_image_caption_Qwen2.5-VL-7B-Instruct.json] Avg BLEU: 0.1519
+
+>>> [spatial_Qwen2.5-VL-7B-Instruct.json]
+
+=== 文件精度统计 ===
+spatial_Qwen2.5-VL-7B-Instruct.json                 准确率: 23.00%  (23/100)
+
+总体精度: 23.00%  (23/100)

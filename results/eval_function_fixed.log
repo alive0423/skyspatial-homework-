@@ -1,0 +1,18 @@
+=== FIXED FUNCTION: Sky-VLM ===
+Label根目录: /root/autodl-tmp/SpatialSKy/UAVScenes/interval5_CAM_label
+加载了 26 个类别
+
+==============================
+开始评估文件: /root/autodl-tmp/SpatialSKy/results_skyvlm/function_Sky-VLM.json
+==============================
+✅ 文件评估完成: function_Sky-VLM.json
+Point任务: 0.00% | 选择题: 77.78% | 开放问答BLEU: 13.35% | 平均得分: 45.56%
+=== FIXED FUNCTION: Qwen2.5-VL-7B ===
+Label根目录: /root/autodl-tmp/SpatialSKy/UAVScenes/interval5_CAM_label
+加载了 26 个类别
+
+==============================
+开始评估文件: /root/autodl-tmp/SpatialSKy/results_qwen25vl_7b/function_Qwen2.5-VL-7B-Instruct.json
+==============================
+✅ 文件评估完成: function_Qwen2.5-VL-7B-Instruct.json
+Point任务: 0.00% | 选择题: 44.44% | 开放问答BLEU: 0.83% | 平均得分: 22.64%

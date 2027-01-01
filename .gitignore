@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Large datasets, model checkpoints, and caches (NEVER commit to GitHub!)
+UAVScenes/
+models/
+hf_cache/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.zip
+*.tar.gz
+
+# Raw per-sample inference outputs (keep compact logs/figures in results/ & assets/)
+exp_outputs/
+results_skyvlm/
+results_qwen25vl_7b/
+results_exp1_*/
+results_exp4_*/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
